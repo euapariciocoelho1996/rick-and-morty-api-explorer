@@ -1,0 +1,18 @@
+ .status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.status-alive {
+  color: oklch(76.8% 0.233 130.85);
+}
+
+.status-dead {
+  color: oklch(57.7% 0.245 27.325);
+}
+
+.status-unknown {
+  color: oklch(40% 0.02 260);
+}
